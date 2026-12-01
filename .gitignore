@@ -1,0 +1,64 @@
+# Dependencies and generated application output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
+*.tsbuildinfo
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+!.env.example.*
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+*.swp
+*.swo
+*~
+*.bak
+*.backup
+*.old
+*.orig
+*.save
+*.rej
+.cache/
+
+# Operating system and IDE files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+.vs/
+
+# Local databases, dumps, and uploads
+*.sqlite
+*.sqlite3
+*.db
+*.mdb
+*.dump
+*.bson
+*.wt
+*.journal
+uploads/
+
+# Local agent tooling and downloaded audit material
+.agents/
+.codex/
+security-audit-skill-main/
